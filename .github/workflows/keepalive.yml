@@ -1,4 +1,4 @@
-name: Supabase keep-alive
+name: Supabase keep-alive #this is the name.
 
 on:
   schedule:
